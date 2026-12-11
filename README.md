@@ -10,6 +10,12 @@ Servidor [MCP](https://modelcontextprotocol.io) que dá ao Claude (ou a qualquer
 
 <p align="center"><img src="docs/images/fluxo-tasks.svg" alt="Das tarefas do Google ao Claude" width="90%"></p>
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Minhas pendências ficavam espalhadas, e eu queria que a IA criasse e organizasse tarefas direto no Google Tasks, separadas da agenda. | OAuth, subtarefas e uma regra clara do que vai para o Tasks e do que vai para o Calendar, sem banco próprio. |
+
 ## Ferramentas
 
 | Ferramenta | O que faz |
